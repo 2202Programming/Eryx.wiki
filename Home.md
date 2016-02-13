@@ -1,3 +1,4 @@
+![LOGO](http://www.beastrobotics.com/wp-content/uploads/2015/02/Main.jpg)
 # Welcome to the Eryx wiki!
 List of current Robots supported with this code
 * Oryx
